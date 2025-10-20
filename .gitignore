@@ -31,3 +31,5 @@ build/
 .DS_Store
 Thumbs.db
 
+# Archives (exclude reassembled file, keep parts)
+whisper-small-model.tar.gz
